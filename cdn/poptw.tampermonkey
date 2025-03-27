@@ -1,0 +1,8 @@
+// ==UserScript==
+// @name         Pop TW
+// @author       PopAndBoom
+// @version      1.0
+// @require      https://raw.githubusercontent.com/your-username/repository/main/dist/script.min.js
+// @match        *://*/*
+// @grant        none
+// ==/UserScript==

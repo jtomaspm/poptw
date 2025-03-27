@@ -3,9 +3,8 @@
   "version": "1.0.0",
   "main": "src/index.ts",
   "scripts": {
-    "build": "npx tsc && node ci/build.js",
     "clean": "rm -rf dist && mkdir dist",
-    "start": "npm run clean && npm run build"
+    "build": "npm run clean && npx tsc && node ci/build.js"
   },
   "keywords": [],
   "author": "",
