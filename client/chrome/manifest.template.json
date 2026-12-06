@@ -1,0 +1,61 @@
+{
+  "manifest_version": 3,
+  "name": "poptw",
+  "version": "0.1.4",
+  "minimum_chrome_version": "120",
+  "description": "Connect the current Tribal Wars session to your self-hosted dashboard.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "alarms"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "poptw",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.tribalwars.com.pt/game.php*",
+        "https://*.tribalwars.com.br/game.php*",
+        "https://*.tribalwars.net/game.php*",
+        "https://*.tribalwars.us/game.php*",
+        "https://*.tribalwars.it/game.php*",
+        "https://*.tribalwars.fr/game.php*",
+        "https://*.tribalwars.sk/game.php*",
+        "https://*.divokekmeny.cz/game.php*",
+        "https://*.guerrastribales.es/game.php*",
+        "https://*.die-staemme.de/game.php*"
+      ],
+      "js": [
+        "panel.js"
+      ],
+      "css": [
+        "panel.css"
+      ]
+    }
+  ],
+  "host_permissions": [
+    "https://*.tribalwars.com.pt/*",
+    "https://*.tribalwars.com.br/*",
+    "https://*.tribalwars.net/*",
+    "https://*.tribalwars.us/*",
+    "https://*.tribalwars.it/*",
+    "https://*.tribalwars.fr/*",
+    "https://*.tribalwars.sk/*",
+    "https://*.divokekmeny.cz/*",
+    "https://*.guerrastribales.es/*",
+    "https://*.die-staemme.de/*"
+  ]
+}
