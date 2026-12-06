@@ -1,0 +1,38 @@
+#poptw-panel {
+    box-sizing: border-box;
+    position: fixed;
+    top: min(8.5rem, 24vh);
+    z-index: 20;
+    width: var(--poptw-width);
+    margin: 0;
+    border: 1px solid #7d510f;
+    box-shadow: 1px 1px 2px 1px rgba(60, 30, 0, 0.2);
+}
+#poptw-panel[data-side="left"] { left: var(--poptw-offset); }
+#poptw-panel[data-side="right"] { right: var(--poptw-offset); }
+#poptw-panel[hidden], #poptw-panel [hidden] { display: none; }
+#poptw-panel table { width: 100%; }
+#poptw-panel td { overflow-wrap: anywhere; }
+#poptw-panel[data-mode="compact"] h4 {
+    overflow: hidden;
+    padding-inline: 1px;
+    text-align: center;
+}
+.poptw-options {
+    margin: 2rem auto;
+    max-width: 29rem;
+    padding: 0 1rem;
+    font: 15px/1.5 system-ui, sans-serif;
+    color: #382407;
+    background: #f7eed8;
+}
+.poptw-options form { display: grid; gap: .45rem; }
+.poptw-options input { padding: .45rem; font: inherit; margin-bottom: .5rem; }
+.poptw-options button { justify-self: start; padding: .45rem .7rem; }
+.poptw-options button {
+    color: #332008;
+    background: #f6e5bb;
+    border: 1px solid #917035;
+    border-radius: 2px;
+    cursor: pointer;
+}

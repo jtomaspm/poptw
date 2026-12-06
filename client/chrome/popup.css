@@ -1,0 +1,26 @@
+body {
+    min-width: 9rem;
+    margin: 0;
+    padding: .25rem;
+    color: #281c0e;
+    background: #f4e4bc;
+    font: 12px Verdana, Arial, sans-serif;
+}
+button {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: .45rem .5rem;
+    text-align: left;
+    color: inherit;
+    background: transparent;
+    border: 1px solid transparent;
+    font: inherit;
+}
+button:enabled { cursor: pointer; }
+button:enabled:hover, button:focus-visible {
+    background: #e3c682;
+    border-color: #7d510f;
+}
+button:disabled { color: #6d624e; }
+#error { margin: .35rem .5rem; color: #84281a; }
